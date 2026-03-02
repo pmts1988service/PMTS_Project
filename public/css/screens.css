@@ -1,0 +1,259 @@
+/* ================================================================
+   PMTS Screen-Specific Styles
+   ================================================================ */
+
+/* ── Login Screen ─────────────────────────────────────────────── */
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-surface);
+}
+.login-card {
+  background: var(--color-bg);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  padding: var(--space-xxxl) var(--space-xxl);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+.login-logo {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto var(--space-base);
+}
+.login-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-xs);
+}
+.login-subtitle {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+  margin-bottom: var(--space-xxl);
+}
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-base);
+  text-align: left;
+}
+.login-form .btn-primary {
+  width: 100%;
+  padding: 10px;
+  font-size: var(--font-size-md);
+  margin-top: var(--space-sm);
+}
+.login-forgot {
+  text-align: center;
+  margin-top: var(--space-base);
+}
+.login-error {
+  background: var(--color-error-light);
+  color: var(--color-error);
+  padding: var(--space-md);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+/* ── App Shell ────────────────────────────────────────────────── */
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.app-content {
+  flex: 1;
+  padding: var(--space-xl);
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+}
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-xl);
+}
+.page-title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* ── Dashboard ────────────────────────────────────────────────── */
+.dashboard-section-title {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text);
+  margin-bottom: var(--space-base);
+  margin-top: var(--space-xl);
+}
+
+/* ── Ticket Detail ────────────────────────────────────────────── */
+.ticket-detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: var(--space-xl);
+  align-items: flex-start;
+}
+.ticket-detail-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+.ticket-detail-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  position: sticky;
+  top: 72px;
+}
+.detail-section {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+}
+.detail-section-title {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-md);
+}
+.detail-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-sm) 0;
+}
+.detail-field:not(:last-child) {
+  border-bottom: 1px solid var(--color-surface);
+}
+.detail-field-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+.detail-field-value {
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+}
+.detail-field-value a {
+  color: var(--color-primary);
+}
+
+/* Ticket header section */
+.ticket-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+.ticket-number {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+.ticket-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  margin-top: var(--space-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+/* Action buttons in sidebar */
+.action-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+.action-list .btn {
+  width: 100%;
+  justify-content: flex-start;
+}
+
+/* ── Admin Screens ─────────────────────────────────────────────── */
+.admin-table-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-base);
+}
+
+/* ── Notes / Add Note ─────────────────────────────────────────── */
+.add-note-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-base);
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-lg);
+}
+.note-type-toggle {
+  display: flex;
+  gap: var(--space-sm);
+}
+.note-type-toggle label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+}
+
+/* ── Print Styles ─────────────────────────────────────────────── */
+@media print {
+  body { background: white; }
+  .top-nav, .filter-bar, .toast-container, .no-print { display: none !important; }
+  .app-content { padding: 0; max-width: 100%; }
+}
+
+/* ── Responsive ───────────────────────────────────────────────── */
+@media (max-width: 1279px) {
+  .ticket-detail-layout {
+    grid-template-columns: 1fr 320px;
+  }
+}
+@media (max-width: 1023px) {
+  .ticket-detail-layout {
+    grid-template-columns: 1fr;
+  }
+  .ticket-detail-sidebar {
+    position: static;
+  }
+}
+@media (max-width: 767px) {
+  .app-content {
+    padding: var(--space-base);
+  }
+  .filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filter-bar .form-input,
+  .filter-bar .form-select {
+    max-width: 100%;
+  }
+  .summary-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .top-nav {
+    padding: 0 var(--space-base);
+  }
+  .nav-links {
+    display: none;
+  }
+}

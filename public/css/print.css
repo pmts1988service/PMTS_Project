@@ -1,0 +1,189 @@
+/* ================================================================
+   PMTS Print Styles — A5 Format (148.5mm × 210mm)
+   ================================================================ */
+@media print {
+  @page {
+    size: A5 portrait;
+    margin: 8mm;
+  }
+}
+
+.print-page {
+  width: 148.5mm;
+  min-height: 210mm;
+  padding: 8mm;
+  margin: 0 auto;
+  background: white;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 10pt;
+  color: #000;
+  line-height: 1.4;
+}
+
+/* ── Print Header ─────────────────────────────────────────────── */
+.print-header {
+  display: flex;
+  align-items: center;
+  gap: 8mm;
+  padding-bottom: 3mm;
+  border-bottom: 1.5pt solid #000;
+  margin-bottom: 4mm;
+}
+.print-logo {
+  width: 18mm;
+  height: 18mm;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.print-company-info {
+  flex: 1;
+}
+.print-company-name {
+  font-size: 14pt;
+  font-weight: bold;
+  margin-bottom: 1mm;
+}
+.print-company-details {
+  font-size: 8pt;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* ── Document Title ───────────────────────────────────────────── */
+.print-doc-title {
+  text-align: center;
+  font-size: 12pt;
+  font-weight: bold;
+  margin: 4mm 0 3mm;
+  text-transform: uppercase;
+  letter-spacing: 0.5pt;
+}
+
+/* ── Document Info Row ────────────────────────────────────────── */
+.print-doc-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 2mm 0;
+  border-bottom: 0.5pt solid #999;
+  margin-bottom: 3mm;
+  font-size: 10pt;
+}
+.print-doc-info strong {
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 11pt;
+}
+
+/* ── Print Sections ───────────────────────────────────────────── */
+.print-section {
+  margin-bottom: 3mm;
+}
+.print-section-title {
+  font-size: 9pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.3pt;
+  color: #333;
+  border-bottom: 0.5pt solid #ccc;
+  padding-bottom: 1mm;
+  margin-bottom: 2mm;
+}
+.print-field {
+  display: flex;
+  padding: 1mm 0;
+  font-size: 10pt;
+}
+.print-field-label {
+  width: 30mm;
+  color: #555;
+  flex-shrink: 0;
+}
+.print-field-value {
+  flex: 1;
+  font-weight: 500;
+}
+
+/* ── Print Table (for device list in delivery note) ───────────── */
+.print-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2mm 0;
+  font-size: 9pt;
+}
+.print-table th {
+  background: #f0f0f0;
+  border: 0.5pt solid #999;
+  padding: 2mm;
+  text-align: left;
+  font-weight: bold;
+  font-size: 8pt;
+  text-transform: uppercase;
+}
+.print-table td {
+  border: 0.5pt solid #999;
+  padding: 2mm;
+  vertical-align: top;
+}
+
+/* ── Terms & Conditions ───────────────────────────────────────── */
+.print-terms {
+  font-size: 8pt;
+  color: #333;
+  margin: 3mm 0;
+}
+.print-terms ol {
+  margin: 0;
+  padding-left: 5mm;
+}
+.print-terms li {
+  margin-bottom: 1mm;
+}
+
+/* ── Signature Block ──────────────────────────────────────────── */
+.print-signatures {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6mm;
+  padding-top: 3mm;
+}
+.print-sig-block {
+  text-align: center;
+  width: 45%;
+}
+.print-sig-line {
+  border-top: 0.5pt solid #000;
+  padding-top: 1mm;
+  margin-top: 12mm;
+  font-size: 9pt;
+  color: #555;
+}
+
+/* ── Print Footer ─────────────────────────────────────────────── */
+.print-footer {
+  margin-top: auto;
+  padding-top: 3mm;
+  border-top: 0.5pt solid #ccc;
+  font-size: 7pt;
+  color: #777;
+  text-align: center;
+}
+
+/* ── Copy Label ───────────────────────────────────────────────── */
+.print-copy-label {
+  position: absolute;
+  top: 4mm;
+  right: 4mm;
+  font-size: 8pt;
+  font-weight: bold;
+  color: #999;
+  text-transform: uppercase;
+  border: 0.5pt solid #ccc;
+  padding: 1mm 3mm;
+}
+
+/* ── Screen Preview ───────────────────────────────────────────── */
+@media screen {
+  .print-page {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    margin: 20px auto;
+  }
+}

@@ -1,0 +1,181 @@
+/* ================================================================
+   PMTS Design System — Atlassian-Inspired
+   ================================================================ */
+
+/* ── CSS Custom Properties (Design Tokens) ───────────────────── */
+:root {
+  /* Primary Colors */
+  --color-primary:        #0052CC;
+  --color-primary-hover:  #0747A6;
+  --color-primary-light:  #DEEBFF;
+
+  /* Status Colors */
+  --color-success:        #36B37E;
+  --color-success-light:  #E3FCEF;
+  --color-warning:        #FFAB00;
+  --color-warning-light:  #FFFAE6;
+  --color-error:          #DE350B;
+  --color-error-light:    #FFEBE6;
+  --color-info:           #0065FF;
+  --color-info-light:     #DEEBFF;
+
+  /* SLA Colors */
+  --sla-green:            #36B37E;
+  --sla-yellow:           #FFAB00;
+  --sla-orange:           #FF5630;
+  --sla-red:              #DE350B;
+
+  /* Neutrals */
+  --color-bg:             #FFFFFF;
+  --color-surface:        #F4F5F7;
+  --color-surface-hover:  #EBECF0;
+  --color-text:           #172B4D;
+  --color-text-secondary: #6B778C;
+  --color-text-subtle:    #97A0AF;
+  --color-border:         #DFE1E6;
+  --color-border-strong:  #C1C7D0;
+  --color-overlay:        rgba(9, 30, 66, 0.54);
+
+  /* Typography */
+  --font-family:          'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono:            'JetBrains Mono', 'Consolas', 'Courier New', monospace;
+  --font-size-xs:         11px;
+  --font-size-sm:         12px;
+  --font-size-base:       14px;
+  --font-size-md:         16px;
+  --font-size-lg:         20px;
+  --font-size-xl:         24px;
+  --font-size-xxl:        28px;
+  --font-weight-normal:   400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+  --font-weight-bold:     700;
+  --line-height-base:     1.5;
+  --line-height-tight:    1.25;
+
+  /* Spacing */
+  --space-xxs:  2px;
+  --space-xs:   4px;
+  --space-sm:   8px;
+  --space-md:   12px;
+  --space-base: 16px;
+  --space-lg:   20px;
+  --space-xl:   24px;
+  --space-xxl:  32px;
+  --space-xxxl: 48px;
+
+  /* Borders & Radius */
+  --radius-sm:  3px;
+  --radius-md:  4px;
+  --radius-lg:  8px;
+  --radius-xl:  12px;
+  --radius-full: 50%;
+
+  /* Shadows */
+  --shadow-sm:  0 1px 2px rgba(9, 30, 66, 0.08);
+  --shadow-md:  0 4px 8px rgba(9, 30, 66, 0.1), 0 0 1px rgba(9, 30, 66, 0.12);
+  --shadow-lg:  0 8px 16px rgba(9, 30, 66, 0.15), 0 0 1px rgba(9, 30, 66, 0.12);
+  --shadow-xl:  0 12px 24px rgba(9, 30, 66, 0.2), 0 0 1px rgba(9, 30, 66, 0.12);
+
+  /* Transitions */
+  --transition-fast:   0.1s ease;
+  --transition-base:   0.2s ease;
+  --transition-slow:   0.3s ease;
+
+  /* Z-Index Layers */
+  --z-base:     1;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-modal:    500;
+  --z-overlay:  400;
+  --z-toast:    600;
+}
+
+/* ── Reset & Base ────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: var(--font-size-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  background: var(--color-surface);
+  min-height: 100vh;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+img { max-width: 100%; display: block; }
+input, select, textarea, button { font-family: inherit; font-size: inherit; }
+
+/* ── Typography ──────────────────────────────────────────────── */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text);
+}
+
+h1 { font-size: var(--font-size-xxl); }
+h2 { font-size: var(--font-size-xl); }
+h3 { font-size: var(--font-size-lg); }
+h4 { font-size: var(--font-size-md); }
+
+.text-secondary { color: var(--color-text-secondary); }
+.text-subtle    { color: var(--color-text-subtle); }
+.text-mono      { font-family: var(--font-mono); }
+.text-sm        { font-size: var(--font-size-sm); }
+.text-xs        { font-size: var(--font-size-xs); }
+.text-center    { text-align: center; }
+.text-right     { text-align: right; }
+
+/* ── Layout Utilities ────────────────────────────────────────── */
+.flex          { display: flex; }
+.flex-col      { flex-direction: column; }
+.flex-wrap     { flex-wrap: wrap; }
+.items-center  { align-items: center; }
+.items-start   { align-items: flex-start; }
+.justify-between { justify-content: space-between; }
+.justify-center  { justify-content: center; }
+.justify-end     { justify-content: flex-end; }
+.gap-xs  { gap: var(--space-xs); }
+.gap-sm  { gap: var(--space-sm); }
+.gap-md  { gap: var(--space-md); }
+.gap-base { gap: var(--space-base); }
+.gap-lg  { gap: var(--space-lg); }
+.gap-xl  { gap: var(--space-xl); }
+.flex-1  { flex: 1; }
+.w-full  { width: 100%; }
+.hidden  { display: none !important; }
+
+/* Spacing helpers */
+.mt-sm  { margin-top: var(--space-sm); }
+.mt-md  { margin-top: var(--space-md); }
+.mt-base { margin-top: var(--space-base); }
+.mt-lg  { margin-top: var(--space-lg); }
+.mt-xl  { margin-top: var(--space-xl); }
+.mb-sm  { margin-bottom: var(--space-sm); }
+.mb-md  { margin-bottom: var(--space-md); }
+.mb-base { margin-bottom: var(--space-base); }
+.mb-lg  { margin-bottom: var(--space-lg); }
+.p-sm   { padding: var(--space-sm); }
+.p-md   { padding: var(--space-md); }
+.p-base { padding: var(--space-base); }
+.p-lg   { padding: var(--space-lg); }
+.p-xl   { padding: var(--space-xl); }

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PMTS — Service Center</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Icons (Lucide via CDN) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="/css/design-system.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/screens.css">
+  <link rel="stylesheet" href="/css/print.css">
+
+  <!-- Firebase SDKs (compat) -->
+  <script defer src="/__/firebase/12.10.0/firebase-app-compat.js"></script>
+  <script defer src="/__/firebase/12.10.0/firebase-auth-compat.js"></script>
+  <script defer src="/__/firebase/12.10.0/firebase-firestore-compat.js"></script>
+  <script defer src="/__/firebase/12.10.0/firebase-storage-compat.js"></script>
+  <script defer src="/__/firebase/12.10.0/firebase-functions-compat.js"></script>
+  <script defer src="/__/firebase/init.js?useEmulator=true"></script>
+
+  <!-- App JS (loaded in order after Firebase) -->
+  <script defer src="/js/utils.js"></script>
+  <script defer src="/js/auth.js"></script>
+  <script defer src="/js/db.js"></script>
+  <script defer src="/js/router.js"></script>
+  <script defer src="/js/components/toast.js"></script>
+  <script defer src="/js/components/modal.js"></script>
+  <script defer src="/js/components/filters.js"></script>
+  <script defer src="/js/screens/login.js"></script>
+  <script defer src="/js/screens/dashboard.js"></script>
+  <script defer src="/js/screens/ticket-list.js"></script>
+  <script defer src="/js/screens/ticket-create.js"></script>
+  <script defer src="/js/screens/ticket-detail.js"></script>
+  <script defer src="/js/screens/sc-devices.js"></script>
+  <script defer src="/js/screens/outsourcing.js"></script>
+  <script defer src="/js/screens/admin-users.js"></script>
+  <script defer src="/js/screens/admin-master.js"></script>
+  <script defer src="/js/screens/admin-settings.js"></script>
+  <script defer src="/js/screens/admin-audit.js"></script>
+  <script defer src="/js/components/print.js"></script>
+  <script defer src="/js/app.js"></script>
+</head>
+<body>
+  <!-- Toast Container (always present) -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- App Root -->
+  <div id="app"></div>
+</body>
+</html>
